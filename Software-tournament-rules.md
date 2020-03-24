@@ -1,6 +1,6 @@
 The Mini4wdChrono software at this moment supports the italian tournament rules.
 
-*** Race
+## Race
 
 - The race is divided in 6 manches (can be reduced for time reasons)
 - A pause of 5-10 minutes is usually allowed between manches.
@@ -12,7 +12,7 @@ The Mini4wdChrono software at this moment supports the italian tournament rules.
 - Also 3 more players after them join the final manche for 4-5-6th place.
 - In the software, final manches are automatically generated if you click the "next round" button when you are at the last round of the race.
 
-*** Finals
+## Finals
 
 - Before the start of the finals, the top 6 players must bring the car to the judge for inspection (this is called "closed park"). After this, the players cannot modify the cars, repair the cars using any tool, or change batteries (the only exception is cleaning the tires with a cloth after each round)
 - Each final consists of 3 rounds. 
