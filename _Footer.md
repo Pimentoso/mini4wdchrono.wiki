@@ -1,0 +1,1 @@
+[<- back to the home page](https://github.com/Pimentoso/mini4wdchrono/wiki)
