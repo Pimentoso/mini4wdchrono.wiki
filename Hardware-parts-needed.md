@@ -29,3 +29,20 @@ https://www.aliexpress.com/item/32962136265.html
 https://www.aliexpress.com/item/32666789405.html
 
 - A straight piece of 3 lane Japan Cup Mini4wd track.
+
+## Optional: shield PCB
+
+Inside the /resources/kicad/pro_micro_shield folder there is a Kicad project for a simple breakout board you can have manufactured for cheap. You can solder an Arduino Pro Micro on it, along with all the lap timer components easily and cleanly. You can also find a 3d-printable case for it inside the 3d_models folder.
+
+![diagram](https://raw.githubusercontent.com/Pimentoso/mini4wdchrono/master/images/shield1.png)
+
+![diagram](https://raw.githubusercontent.com/Pimentoso/mini4wdchrono/master/images/shield2.png)
+
+You can get the shield printed for as low as 2 dollars for 5 of them on JLCPCB.
+
+- Go to https://jlcpcb.com/
+- Click "quote now".
+- Click "add your gerber file".
+- Upload the Archive.zip file you can find inside the /resources/kicad/pro_micro_shield/gerber folder.
+- Leave all settings to default, you can change the color if you want. Blue and red are very nice.
+- Click "add to cart" and proceed to order.
