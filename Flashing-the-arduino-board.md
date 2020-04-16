@@ -11,7 +11,11 @@ You need to flash the StandardFirmataPlus firmware on your arduino board. This w
 
 ### Flashing the firmware (if using RGB strip)
 
-If you are using the LED RGB strip, you need node-pixel Firmata instead of the regular one. [Refer to the documentation here.](https://github.com/ajfisher/node-pixel/blob/master/docs/installation.md#b-node-pixel-firmata) The relevant commands are
+If you are using the LED RGB strip, you need node-pixel Firmata instead of the regular one. You can find precompiled hex files inside the `/resources/firmware` folder for the UNO, Nano or ProMicro boards. You can flash hex files using [QMK Toolbox](https://github.com/qmk/qmk_toolbox/releases) and selecting the correct microcontroller in the menu.
+
+If you're using other boards, you can use the `interchange` tool. [Refer to the documentation here.](https://github.com/ajfisher/node-pixel/blob/master/docs/installation.md#b-node-pixel-firmata) 
+
+The relevant commands are
 
 ```
 npm install -g nodebots-interchange
