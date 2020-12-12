@@ -32,7 +32,7 @@ https://www.aliexpress.com/item/32666789405.html
 
 ## Optional: shield PCB
 
-Inside the /resources/kicad/pro_micro_shield folder there is a Kicad project for a simple breakout board you can have manufactured for cheap. You can solder an Arduino Pro Micro on it, along with all the lap timer components easily and cleanly. You can also find a 3d-printable case for it inside the 3d_models folder.
+Inside the /resources/kicad/pro_micro_shield folder there is a Kicad project for a simple breakout board you can have manufactured for cheap. You can solder an Arduino Pro Micro on it, along with all the lap timer components easily and cleanly.
 
 ![diagram](https://raw.githubusercontent.com/Pimentoso/mini4wdchrono/master/images/shield1.png)
 
