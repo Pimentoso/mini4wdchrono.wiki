@@ -8,7 +8,7 @@ https://www.aliexpress.com/item/32849563958.html
 
 - 3x laser diodes.
 
-https://www.aliexpress.com/item/32822976597.html
+https://www.aliexpress.com/item/2009867110.html
 
 - 3x phototransistor sensors. I'm using TEMT6000 for their slim form factor. Do not use photoresistors, they're slow.
 
